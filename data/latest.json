@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "genere_le": "2026-12-08T16:21:42.777Z",
+  "date": "2026-12-09",
+  "genere_le": "2026-12-09T18:44:21.141Z",
   "digest": {
     "categories": [
       {
@@ -38,13 +38,13 @@
         "source": "scikit-learn · releases",
         "url": "https://github.com/scikit-learn/scikit-learn/releases.atom",
         "ok": true,
-        "count": 0
+        "count": 1
       },
       {
         "source": "CERT-FR",
         "url": "https://cert.cyber.gouv.fr/avis/feed/",
         "ok": true,
-        "count": 11
+        "count": 32
       },
       {
         "source": "CNIL",
@@ -56,11 +56,11 @@
         "source": "GitHub Blog · sécurité",
         "url": "https://github.blog/security/feed/",
         "ok": true,
-        "count": 1
+        "count": 4
       }
     ],
     "analyses": 0,
     "rejets": 0,
-    "lots_en_erreur": 2
+    "lots_en_erreur": 4
   }
 }
