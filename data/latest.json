@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "genere_le": "2026-12-09T18:44:21.141Z",
+  "date": "2026-12-10",
+  "genere_le": "2026-12-10T20:39:48.873Z",
   "digest": {
     "categories": [
       {
@@ -44,13 +44,13 @@
         "source": "CERT-FR",
         "url": "https://cert.cyber.gouv.fr/avis/feed/",
         "ok": true,
-        "count": 32
+        "count": 37
       },
       {
         "source": "CNIL",
         "url": "https://www.cnil.fr/fr/rss.xml",
         "ok": true,
-        "count": 1
+        "count": 3
       },
       {
         "source": "GitHub Blog · sécurité",
