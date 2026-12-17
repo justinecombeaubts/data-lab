@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "genere_le": "2026-12-12T10:58:23.301Z",
+  "date": "2026-12-17",
+  "genere_le": "2026-12-17T11:29:43.706Z",
   "digest": {
     "categories": [
       {
@@ -32,19 +32,19 @@
         "source": "numpy · releases",
         "url": "https://github.com/numpy/numpy/releases.atom",
         "ok": true,
-        "count": 1
+        "count": 0
       },
       {
         "source": "scikit-learn · releases",
         "url": "https://github.com/scikit-learn/scikit-learn/releases.atom",
         "ok": true,
-        "count": 1
+        "count": 0
       },
       {
         "source": "CERT-FR",
         "url": "https://cert.cyber.gouv.fr/avis/feed/",
         "ok": true,
-        "count": 24
+        "count": 3
       },
       {
         "source": "CNIL",
@@ -56,11 +56,11 @@
         "source": "GitHub Blog · sécurité",
         "url": "https://github.blog/security/feed/",
         "ok": true,
-        "count": 4
+        "count": 2
       }
     ],
     "analyses": 0,
     "rejets": 0,
-    "lots_en_erreur": 4
+    "lots_en_erreur": 1
   }
 }
